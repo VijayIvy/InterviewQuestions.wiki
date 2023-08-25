@@ -1,7 +1,7 @@
 Welcome to the InterviewQuestions wiki!
 Java
 
-1) Lamda expression to print highest salary of employee from each dept 
+1.Lamda expression to print highest salary of employee from each dept 
 
 EMployee - ID,Name, Department, Salary, Gender, Mobile no, EMailID
 Department - ID, Name
@@ -13,7 +13,7 @@ deptList .add(dept1);
 
 Dept Name : Name Of EMployee : Salary
 
-2.Stream()
+2.Stream for below
 List<Item> items = Arrays.asList(new Item("apple", 10, new BigDecimal("9.99")),                
             new Item("banana", 20, new BigDecimal("19.99")),                
             new Item("orang", 10, new BigDecimal("29.99")),                
@@ -54,7 +54,7 @@ protected static void display(int a, int b){}
 class Child extends Parent{
 public static void display(int x, int y){}
 }
-
+Ans: Could not reduce the visibility and we can increase that
 4.Wrapper class:
 class AutoBoxing{
     public static void main(String[] args) {
@@ -87,7 +87,7 @@ class AutoBoxing{
 
 11. Void method how to validate in junits?
 
-12. Mongo DB VS SQL - > Dynamic data save, Elastic search, get faster, give it all info in a row (Stack over flow -Question->answer->Ques->Ans->Like->dislike) all will in a single objectIf we go for SQL table we need to create table under table
+12. Mongo DB VS SQL - > Dynamic data save, Elastic search, get faster, give it all info in a row (Stack over flow -Question->answer->Ques->Ans->Like->dislike) all will in a single object If we go for SQL table we need to create table under table
 
 13. Jmeter - Service level testing and end to end , Performance
 
