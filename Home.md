@@ -96,3 +96,12 @@ class AutoBoxing{
 15. Agile? Task? Bug? bug fix? log?
 
 16. cloud native application
+
+17. List<String> newList = new ArrayList<String>(); 
+    ArrayList<String> newList = new ArrayList<String>(); 
+    Difference- Runtime polymorphisam  later we can make it as linkedList 
+    Parent parent = new Child()  => Run time Polymor
+
+18 list as final  add? -- we can  modify add  && reassign not possible
+
+19. custom array list not allow duplicate -> create new class and override add method -- this.contains(0bj )
