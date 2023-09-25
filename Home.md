@@ -1,76 +1,76 @@
-Welcome to the InterviewQuestions wiki!
-Java
+**Welcome to the InterviewQuestions wiki!**
+Java:
 
-1.Lamda expression to print highest salary of employee from each dept 
+1. Lamda expression to print highest salary of employee from each dept 
 
-EMployee - ID,Name, Department, Salary, Gender, Mobile no, EMailID
-Department - ID, Name
-Lis<Dep> deptList = new Arraylist<Dept>();
-Dep dept1 = new Dept("1","IT");
-deptList .add(dept1);
-5 department
+   EMployee - ID,Name, Department, Salary, Gender, Mobile no, EMailID
+   Department - ID, Name
+   Lis<Dep> deptList = new Arraylist<Dept>();
+   Dep dept1 = new Dept("1","IT");
+   deptList .add(dept1);
+   5 department
 
 
-Dept Name : Name Of EMployee : Salary
+  Dept Name : Name Of EMployee : Salary
 
 2.Stream for below
-List<Item> items = Arrays.asList(new Item("apple", 10, new BigDecimal("9.99")),                
+      List<Item> items = Arrays.asList(new Item("apple", 10, new BigDecimal("9.99")),                
             new Item("banana", 20, new BigDecimal("19.99")),                
             new Item("orang", 10, new BigDecimal("29.99")),                
             new Item("watermelon", 10, new BigDecimal("29.99")),                
             new Item("papaya", 20, new BigDecimal("9.99")),                
             new Item("apple", 10, new BigDecimal("9.99")),                
             new Item("banana", 10, new BigDecimal("19.99")),               
-             new Item("apple", 20, new BigDecimal("9.99"))        );
-
-{
-    papaya=20, banana=30, apple=40, orang=10, watermelon=10
-}
+            new Item("apple", 20, new BigDecimal("9.99"))        );
+     Output:
+     {
+         papaya=20, banana=30, apple=40, orang=10, watermelon=10
+     }
 
 3.InterFace Default methods
-interface MyInterface1{
-   public static int num = 100;
-   public default void display() {
-      System.out.println("display method of MyInterface1");
+   interface MyInterface1{
+     public static int num = 100;
+     public default void display() {
+     System.out.println("display method of MyInterface1");
    }
-}
-interface MyInterface2{
-   public static int num = 1000;
-   public default void display() {
+
+   interface MyInterface2{
+      public static int num = 1000;
+      public default void display() {
       System.out.println("display method of MyInterface2");
    }
-}
-public class InterfaceExample implements MyInterface1, MyInterface2{
-public static void main(String args[]) {
+
+  public class InterfaceExample implements MyInterface1, MyInterface2{
+  public static void main(String args[]) {
       InterfaceExample obj = new InterfaceExample();
       obj.display();
-   }
-}
+  }
+
 
 3. Visibility
-class Parent{
-protected static void display(int a, int b){}
-}
-class Child extends Parent{
-public static void display(int x, int y){}
-}
-Ans: Could not reduce the visibility and we can increase that
+    class Parent{
+       protected static void display(int a, int b){}
+    }
+    class Child extends Parent{
+       public static void display(int x, int y){}
+   }
+  ** Ans:** Could not reduce the visibility and we can increase that
 4.Wrapper class:
-class AutoBoxing{
+   class AutoBoxing{
     public static void main(String[] args) {
     Integer i= null;
     int a = i;
     System.out.println("a"+a);    
     }
-}
-----------------------------------------------------------------------------------------
-class AutoBoxing{
+  }
+   ----------------------------------------------------------------------------------------
+  class AutoBoxing{
     public static void main(String[] args) {
     Integer i= 1;
     int a = i;
     System.out.println("a"+a);    
     }
-}
+  }
 
 
 5.Checked/unchecked Exceptions with Examples for Pre-defined and custom exception classes
