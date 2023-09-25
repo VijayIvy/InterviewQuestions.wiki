@@ -105,3 +105,24 @@ Java:
 18 list as final  add? -- we can  modify add  && reassign not possible
 
 19. custom array list not allow duplicate -> create new class and override add method -- this.contains(0bj )
+
+
+
+Rest API  , Path parameter ? query parameter ? data in request body  ?
+handshake exceptions
+marker interface
+program is takin 60sec to run but you need to reduce the time to 30 sec
+what you can do if it has lots of loops
+how to do sync and async calls
+flatmap??
+Struts
+
+When you deploy your service in docker container in a cloud, what are the different points where security vulnerabilities can occur?
+What kind of data you keep in request body and what do you keep in path parameters?
+A property like id would be in path parameter or request body?
+
+How do you handle security vulnerabilities in your service?
+
+
+When you deploy your service in docker container in a cloud, what are the different points where security vulnerabilities can occur?What kind of data you keep in request body and what do you keep in path parameters?A property like id would be in path parameter or request body?How do you handle secu…
+When you create a new feature or update an existing one, what are the considerations ? What is your approach?
