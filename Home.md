@@ -126,3 +126,14 @@ How do you handle security vulnerabilities in your service?
 
 When you deploy your service in docker container in a cloud, what are the different points where security vulnerabilities can occur?What kind of data you keep in request body and what do you keep in path parameters?A property like id would be in path parameter or request body?How do you handle secu…
 When you create a new feature or update an existing one, what are the considerations ? What is your approach?
+
+
+# Advantages of micro services
+# Functional interface purpose
+# Performance tuning java  application
+# One sample issue  faced in your application and how you overcome that.
+# Stream API purpose
+# how to maintain the state in react
+# how to maintain the transaction in spring boot
+# various design pattern in micro services
+# Connection pooling in spring boot micro services - HikariCP 
